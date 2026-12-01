@@ -1,102 +1,59 @@
-# 🎯 Haryana Student Career Guide
+<div align="center">
 
-A comprehensive, **fully offline, mobile-friendly career guidance web application** developed for 10th-standard students of Haryana. The application enables students to select their area of interest, enter their Class 10 aggregate percentage, and choose their district to receive **personalized career recommendations** — including recommended academic streams, relevant job roles, expected salary ranges, suggested government employment options, and actionable next steps.
+# Haryana Student Career Guide
 
-> **Single self-contained file** — `haryana-student-guide.html` — requiring **no installation, no server, and no internet connection**. The application runs directly in any modern web browser.
+**Bilingual (Hindi and English) career guidance for Class 10 students in Haryana. One HTML file, works offline.**
 
----
+[![Live demo](https://img.shields.io/badge/Live%20demo-Open%20the%20guide-16a34a?style=for-the-badge)](https://maffi-devi.github.io/Haryana-Student-Career-Guide/haryana-student-guide.html)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](#tech-stack)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](#tech-stack)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](#tech-stack)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://maffi-devi.github.io/Haryana-Student-Career-Guide/haryana-student-guide.html)
 
-## 🔗 Live Demo
+<img src="docs/demo.gif" alt="Choosing IT, entering 78% and Kaithal district, then reading the career suggestions" width="360">
 
-Access the deployed application here:
+</div>
 
-> **[▶ Haryana Student Career Guide — Live Preview](https://maffi-devi.github.io/Haryana-Student-Career-Guide/haryana-student-guide.html)**
+## About
 
-The application is hosted on **GitHub Pages** at no cost and is publicly accessible from any device — mobile or desktop — with no prior setup required.
+After Class 10, most students in small Haryana towns choose a stream based on what friends pick. This guide asks three things, the student's interest, Class 10 percentage and district, and answers with a suggested stream, three realistic jobs with salary ranges, a related Haryana government job and the next step to take. It is written in the mix of Hindi and English that students actually speak.
 
----
+It is a single self-contained file, so it can be shared on WhatsApp or a pen drive and opened on any phone without internet.
 
-## ✨ Key Features
+## Features
 
-### 🎯 Career Guidance Module
-- **23 career categories** encompassing a broad range of fields:
-  Science, Commerce, Arts, Agriculture, Information Technology, Government Services, Defence, Sports, Medical & Healthcare, Teaching, Media & Journalism, Law, Banking & Finance, Fashion & Design, Hotel Management & Tourism, Animation & Gaming, Pharmacy, Aviation, Electrical & Electronics, Environment & Green Jobs, Logistics & Transport, Psychology & Counseling, and Beauty & Wellness.
-- Students may **select a predefined interest tile** or **enter a custom interest**.
-- Based on the **Class 10 percentage (range 30–100)**, the student is assigned to one of **three performance levels**:
-  - **High (75% and above)** → advanced / top-tier career paths
-  - **Mid (50% – 74%)** → strong mid-tier career options
-  - **Low (30% – 49%)** → practical entry-level & skill-based careers
-- Each recommendation includes: **recommended academic stream, three job options (with title, English equivalent, description, and salary), a suggested government job, and a clear next-step action plan.**
+| Module | What it does |
+| --- | --- |
+| Career guide | 23 interest areas × 3 score bands (75%+, 50–74%, 30–49%) = about 207 career paths, each with stream, three jobs and salary, a government job and next steps |
+| District context | All 22 districts of Haryana, with local institutes and HSSC, HPSC, Rozgar Mela and HSDM references |
+| Language help | Hindi → English and English → Hindi translation with word-by-word breakdown, examples and a simple-explanation mode |
+| Free Q&A | More than 55 common student questions, answered by keyword matching |
 
-### 📖 Language Assistance Module
-- **Hindi → English** and **English → Hindi** translations with word-by-word breakdowns.
-- **Practical usage examples** provided for each translated term.
-- **Explain mode**, which clarifies concepts in straightforward, accessible language.
-- **"Haryana Tip"** boxes offering localized, practical advice.
+## How it works
 
-### ❓ Free Question & Answer Module
-- Built-in database of **over 55 questions** (Haryana-specific).
-- **Keyword-based matching** instantly returns the most relevant answer.
-
-### 📱 Fully Offline & Self-Contained Architecture
-- **Zero external dependencies** — no external stylesheets, scripts, images, or fonts. All resources reside within a single file.
-- Fully functional **without an internet connection**.
-- **Mobile-first responsive design**, optimized for both smartphones and desktop displays.
-- Includes a decorative **Haryana tricolor bar**.
-- Bilingual interface combining **Hinglish and Devanagari**, reflecting the natural language of Haryana students.
-
----
-
-## 🚀 Usage Instructions
-
-### Online Access
-Open the live link provided above to begin using the application immediately.
-
-### Local / Offline Execution
-```powershell
-# Open the file directly in your default browser
-start haryana-student-guide.html
+```mermaid
+flowchart LR
+    A[Interest<br>23 areas] --> D[Career lookup]
+    B[Class 10 %] --> C{Score band}
+    C -->|75+| D
+    C -->|50-74| D
+    C -->|30-49| D
+    E[District] --> D
+    D --> F[Stream + 3 jobs + salary<br>Govt job + next step]
 ```
 
-Alternatively, drag and drop the HTML file into any web browser window. **No additional configuration is required.**
+All data and logic live inside `haryana-student-guide.html`: no server, no external fonts or scripts, no tracking.
 
-### Career Guide — Step-by-Step
-1. Navigate to the **Career Guide** tab.
-2. Select your area of interest, or enter a custom interest below the tiles.
-3. Enter your **Class 10 percentage** (30–100).
-4. Select your **district** from the list.
-5. Click **"Show My Career"** — the application will present your top career options, a recommended government job, and a defined next step.
+## Tech stack
 
----
+HTML5, CSS3 (mobile-first), vanilla JavaScript, hosted free on GitHub Pages.
 
-## 🗂️ Project Structure
+## Run locally
 
-```
-Haryana-Student-Career-Guide/
-└── haryana-student-guide.html   # (Single self-contained file containing all code and assets)
-```
+Download `haryana-student-guide.html` and open it in any browser. Nothing to install.
 
----
+## Author
 
-## 🧠 Career Data Specification
+**Maffi Bhall** · [Portfolio](https://maffi-devi.github.io/) · [LinkedIn](https://www.linkedin.com/in/bhallmaffi/) · [GitHub](https://github.com/Maffi-Devi)
 
-- **23 categories** × **3 performance levels** (high / mid / low) = **approximately 207 career path entries**.
-- Each entry contains a recommended academic stream, three job options (title, English equivalent, description, salary), a recommended government job, and actionable next-step guidance.
-
----
-
-## 🏛️ Haryana-Specific Content
-
-- All **22 Haryana districts** included.
-- References to **HSSC, HPSC, Rozgar Mela, and HSDM** (Haryana Skill Development Mission).
-- District-specific career context for **Chandigarh, Panchkula, Kaithal, Gurugram**, and other regions.
-
----
-
-## 📄 License & Intended Purpose
-
-This project is intended for **educational purposes**, aimed at helping Haryana students develop career awareness and make informed decisions regarding their academic and professional futures.
-
----
-
-*Developed with dedication for the students of Haryana.*
+Made for students of Haryana, for educational use.
