@@ -4,7 +4,7 @@
 
 **Bilingual (Hindi and English) career guidance for Class 10 students in Haryana. One HTML file, works offline.**
 
-<img src="docs/demo.gif" alt="Choosing IT, entering 78% and Kaithal district, then reading the career suggestions" width="340">
+<p><img<img src="docs/demo.gif" alt="Choosing IT, entering 78% and Kaithal district, then reading the career suggestions" width="340"></p>
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-Open%20the%20guide-16a34a?style=for-the-badge)](https://maffi-devi.github.io/Haryana-Student-Career-Guide/haryana-student-guide.html)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](#tech-stack)
